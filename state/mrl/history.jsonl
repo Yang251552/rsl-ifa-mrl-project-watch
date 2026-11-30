@@ -22,3 +22,4 @@
 {"ts": "2026-11-24T05:19:30+01:00", "event": "removed", "url": "https://sirop.org/app/9d6e42e6-f075-449f-b490-747f5e91fc67", "title": "Automatic Data Generation for Dexterous Humanoid Loco-Manipulation"}
 {"ts": "2026-11-24T05:19:30+01:00", "event": "new", "url": "https://sirop.org/app/e7096bf3-ae33-46c0-bdb5-349e9435d448", "title": "Agentic Curricula for Dexterous Humanoid Locomanipulation", "date": "23.11.2026"}
 {"ts": "2026-11-25T04:06:36+01:00", "event": "new", "url": "https://sirop.org/app/207edd45-e477-4d89-962e-03fe75a72af4", "title": "Learning to Probe Footholds for Humanoid Ladder Climbing", "date": "24.11.2026"}
+{"ts": "2026-11-30T14:57:42+01:00", "event": "removed", "url": "https://sirop.org/app/860e396f-9407-4e0f-adf2-70a3c3dc1805", "title": "LiDAR-Visual-Inertial Odometry with a Unified Representation"}
