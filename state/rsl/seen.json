@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:10:04+01:00",
+ "updated": "2026-11-30T02:26:09+01:00",
  "seen": {
   "https://sirop.org/app/1f6ace63-f92d-48fd-b4cc-250a94316f00": "Learning to Ski: Reinforcement Learning for Humanoid Skiing with Poles",
   "https://sirop.org/app/ae4b8ec2-11ba-46c1-9e79-aeeccd717bdd": "Bi-manual Locomanipulation on EngineAI T800",
@@ -18,7 +18,6 @@
   "https://sirop.org/app/bcfdc55b-485d-4ede-968b-a7515b331d60": "Embodied, Agentic AI",
   "https://sirop.org/app/7df94e90-acb5-4877-a72f-41b469481bda": "Learning Leg-Based Terrain Interaction Across Gravity Environments for quadrupeds using RL for lunar exploration",
   "https://sirop.org/app/a8894ce2-f1bc-440c-b1d6-e353a485ba6b": "Robotic Characters at Disney Research",
-  "https://sirop.org/app/09e4302c-2b09-4174-b0ff-2891e8d8755b": "Dynamics and Learning-Based Control of Parallel Mechanisms for LEO Applications",
-  "https://sirop.org/app/3d153a31-21c4-473c-a62e-ff7a8a6ec2e3": "Towards ubiquitous intelligent humanoid systems"
+  "https://sirop.org/app/09e4302c-2b09-4174-b0ff-2891e8d8755b": "Dynamics and Learning-Based Control of Parallel Mechanisms for LEO Applications"
  }
 }
