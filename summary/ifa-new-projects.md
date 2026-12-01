@@ -1,8 +1,12 @@
 # ETH IfA 新增在招项目汇总
 
-共 48 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/ifa/history.jsonl` 重新生成，请勿手改。
+共 49 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/ifa/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://control.ee.ethz.ch/education/sa-ma-projects.html
+
+## 2026-12-01
+
+- [Learning to Steer Constrained Followers in Bilevel Problems](https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a)
 
 ## 2026-11-26
 

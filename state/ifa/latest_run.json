@@ -1,71 +1,8 @@
 {
- "run_at": "2026-11-30T14:57:42+01:00",
- "status": "NONE",
- "listed": 37,
+ "run_at": "2026-12-01T09:58:58+01:00",
+ "status": "NEW",
+ "listed": 38,
  "new": [
-  {
-   "url": "https://sirop.org/app/985b2ca3-03a1-40b3-8136-c46d1e4fb830",
-   "title": "Accelerating Closed-Loop Energy System Design with Approximate MPC",
-   "date": "23.11.2026",
-   "desc": "Energy systems planning involves deciding which energy devices to buy based on the demand, weather, and economic scenarios that could happen in the future. Under or oversizing such devices can leave efficiency on the tab",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/fad82145-45ed-4d88-921e-b3f30938bfb0",
-   "title": "Physics-consistent AI-driven optimization of wet-milling processes",
-   "date": "23.11.2026",
-   "desc": "Bead mills are widely used to reduce the size of particles suspended in a liquid. Selecting suitable process parameters is essential for achieving the desired particle size while limiting energy consumption. This project",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/6764b535-bf8f-4913-b037-37fab92ae1d2",
-   "title": "On-Robot Translation of Natural Language into Temporal Logic",
-   "date": "23.11.2026",
-   "desc": "Robots can be given tasks as temporal logic formulas, such as LTL or STL, and controllers that provably carry out those tasks can then be computed automatically. Users, however, give instructions in natural language. Cur",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/e3eebb5a-f2ae-49ce-b87a-ce02b1cf2c57",
-   "title": "Decentralized Stability Certificates and Control Realization for AI Data Centers",
-   "date": "23.11.2026",
-   "desc": "AI data centers are becoming gigawatt-scale, power-electronics-interfaced loads with fast, large and highly correlated power fluctuations, and they have already been involved in several grid incidents. This project takes",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/4f3b66c8-7aea-49c0-9bb0-b4ecc054695f",
-   "title": "Discover What’s Missing: Mining Environment Assumptions for Robot Manipulation",
-   "date": "23.11.2026",
-   "desc": "Robots can learn to perform surprisingly complex tasks from camera images and language instructions, but a learned policy does not necessarily tell us when it will succeed and when it will fail. Changes in the environmen",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/401b59c5-133c-47e4-97b9-091ad8709f2e",
-   "title": "Learning Hard Safety Constraints from Human Motion Data",
-   "date": "23.11.2026",
-   "desc": "Today’s social-navigation model predictive control (MPC) handles personal space with one soft penalty, whose weight has to be tuned by hand. This project would separate comfortable from necessary navigation distances usi",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/bba07ad3-2218-4ee4-a8c4-d3cf17061964",
-   "title": "Integrated-FEA Path Planning for Non-Planar 3D Printing",
-   "date": "23.11.2026",
-   "desc": "Deposited 3D-printed material is anisotropic, and correct alignment of the printing direction with the internal stress is crucial for good mechanical performance @guidetti2025swarm. Yet conventional path-planning approac",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/a6463803-79c4-408b-96d0-acda0c3b4b9c",
-   "title": "Optimal Placement of Grid-Forming Converters for Grid Strength Enhancement",
-   "date": "23.11.2026",
-   "desc": "As synchronous generators are displaced by grid-following (GFL) inverter-based resources, power systems become weaker and stability issues appear more often. Grid-forming (GFM) converters can restore grid strength, but w",
-   "push_date": "2026-11-24"
-  },
-  {
-   "url": "https://sirop.org/app/c7b69b2b-7ca5-4d1c-a3ae-03bbeb00effb",
-   "title": "In Situ Machine Learning Based Anomaly Detection and Quality Prediction in Robotic 3D Printing",
-   "date": "23.11.2026",
-   "desc": "Can a 3D printer recognize when something goes wrong? In extrusion-based additive manufacturing, variations in material flow, temperature, or motion can introduce defects that compromise the finished part. Detecting thes",
-   "push_date": "2026-11-24"
-  },
   {
    "url": "https://sirop.org/app/3ccb4001-cfac-4186-83f3-18611422898c",
    "title": "Learning Storage Functions for Power System Stability",
@@ -107,6 +44,13 @@
    "date": "25.11.2026",
    "desc": "On platforms such as YouTube and Spotify, creators publish contents hoping to reach an audience. Greater exposure can help them attract followers, earn revenue, and secure collaborations, turning creative work into a liv",
    "push_date": "2026-11-26"
+  },
+  {
+   "url": "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a",
+   "title": "Learning to Steer Constrained Followers in Bilevel Problems",
+   "date": "30.11.2026",
+   "desc": "This project develops bilevel optimization algorithms for hierarchical control problems with constrained, black-box followers whose equilibrium responses can be nonsmooth. Building on our recently proposed algorithm, Bil",
+   "push_date": "2026-12-02"
   }
  ],
  "error": null
