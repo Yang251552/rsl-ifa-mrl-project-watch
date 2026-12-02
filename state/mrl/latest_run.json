@@ -1,15 +1,7 @@
 {
- "run_at": "2026-12-01T09:58:59+01:00",
+ "run_at": "2026-12-02T16:39:57+01:00",
  "status": "NONE",
- "listed": 5,
- "new": [
-  {
-   "url": "https://sirop.org/app/207edd45-e477-4d89-962e-03fe75a72af4",
-   "title": "Learning to Probe Footholds for Humanoid Ladder Climbing",
-   "date": "24.11.2026",
-   "desc": "This thesis will use learning from demonstration and reinforcement learning to develop a humanoid ladder-climbing policy that probes for support during ascent and descent when the next rung or the ground is out of view. ",
-   "push_date": "2026-11-25"
-  }
- ],
+ "listed": 4,
+ "new": [],
  "error": null
 }

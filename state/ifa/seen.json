@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:58:58+01:00",
+ "updated": "2026-12-02T16:39:56+01:00",
  "seen": {
   "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a": "Learning to Steer Constrained Followers in Bilevel Problems",
   "https://sirop.org/app/ab476f30-5b8a-4413-b298-6e67f3f064e9": "The \"Give-and-Take\" in Recommender Systems: A Karma Economy for Fair Visibility Allocation",
@@ -23,13 +23,12 @@
   "https://sirop.org/app/57262bf8-83b9-4a5b-93e6-f140a4771b38": "YOULA-OP: Youla Control to Solve Constrained Optimization Problems",
   "https://sirop.org/app/d7346783-0a5b-4c0e-b0e9-32798fb60c73": "Signal Temporal Logic for Environmental Flow Requirements at Reservoirs",
   "https://sirop.org/app/c340194c-bcba-4585-be8d-b00ddb35ee86": "Control Oriented Meta-Learning with Embedded Priors.",
-  "https://sirop.org/app/79cee45c-268f-451a-bfc6-2fc0eebc066b": "Control-based Design of Robust Constrained Optimization Algorithms via Sliding Mode Control",
+  "https://sirop.org/app/79cee45c-268f-451a-bfc6-2fc0eebc066b": "Control-based Design of Optimization Algorithms via Sliding Mode Control",
   "https://sirop.org/app/50e25988-7b8f-475b-af9b-388339fda030": "Functional Incentives for Frequency Reserves: Self-Selection, Attribution, and Strategic Interaction",
   "https://sirop.org/app/69c69a9a-bf85-4f4a-a809-b721ee700769": "Cooperative Multi-Agent Reinforcement Learning for Heterogeneous Drone Fleets",
   "https://sirop.org/app/9d1a7eef-a58b-45b8-a4f7-c272114ebc1b": "Functional Incentives for Sustainable Groundwater Management",
   "https://sirop.org/app/ded44a17-6a85-4c46-8d09-9a1faf20bbe8": "Optimal Race-line Generation for High-performance Autonomous Driving",
   "https://sirop.org/app/433fa592-5a29-4037-81ed-3eef3490b8b6": "Integration of robotaxi in Zurich urban mobility",
-  "https://sirop.org/app/72b24682-bdab-41cd-bd69-1b5f222508e2": "Optimal Test-Time Fine-Tuning of LLMs",
   "https://sirop.org/app/82a9ce79-8028-49ca-8290-651ed8066752": "People's preferences-informed design of large-scale renwable energy systems",
   "https://sirop.org/app/3565e644-2a16-4a8b-8325-52dc596ea2e3": "Benchmarking Traffic Control Algorithms on Urban and Highway Networks",
   "https://sirop.org/app/b705f061-5a07-46dd-84cd-b689c7bc87f4": "Verifiable Control Design with Data-Driven Spectral Submanifolds",

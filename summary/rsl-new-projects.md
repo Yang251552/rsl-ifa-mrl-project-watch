@@ -1,8 +1,13 @@
 # ETH RSL 新增在招项目汇总
 
-共 43 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
+共 45 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://rsl.ethz.ch/education-students/student-projects0/available-projects.html
+
+## 2026-12-02
+
+- [Development of a rung-grasping gripper to enable ladder climbing with the Magnecko quadruped.](https://sirop.org/app/bf8877a1-613c-4ac8-baa9-74706cdb2efc)
+- [Depth-Based Rough Terrain Locomotion for LunarLeaper](https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7)
 
 ## 2026-11-27
 

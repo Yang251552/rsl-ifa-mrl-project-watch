@@ -58,3 +58,4 @@
 {"ts": "2026-11-25T04:06:35+01:00", "event": "new", "url": "https://sirop.org/app/99383b8c-18c2-4925-a27f-5919d6a284a2", "title": "Data Collection for Imitation Learning in Robotics", "date": "24.11.2026"}
 {"ts": "2026-11-26T03:16:08+01:00", "event": "new", "url": "https://sirop.org/app/ab476f30-5b8a-4413-b298-6e67f3f064e9", "title": "The \"Give-and-Take\" in Recommender Systems: A Karma Economy for Fair Visibility Allocation", "date": "25.11.2026"}
 {"ts": "2026-12-01T09:58:58+01:00", "event": "new", "url": "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a", "title": "Learning to Steer Constrained Followers in Bilevel Problems", "date": "30.11.2026"}
+{"ts": "2026-12-02T16:39:56+01:00", "event": "removed", "url": "https://sirop.org/app/72b24682-bdab-41cd-bd69-1b5f222508e2", "title": "Optimal Test-Time Fine-Tuning of LLMs"}

@@ -1,15 +1,8 @@
 {
- "run_at": "2026-12-01T09:58:57+01:00",
- "status": "NONE",
+ "run_at": "2026-12-02T16:39:55+01:00",
+ "status": "NEW",
  "listed": 18,
  "new": [
-  {
-   "url": "https://sirop.org/app/207edd45-e477-4d89-962e-03fe75a72af4",
-   "title": "Learning to Probe Footholds for Humanoid Ladder Climbing",
-   "date": "24.11.2026",
-   "desc": "This thesis will use learning from demonstration and reinforcement learning to develop a humanoid ladder-climbing policy that probes for support during ascent and descent when the next rung or the ground is out of view. ",
-   "push_date": "2026-11-25"
-  },
   {
    "url": "https://sirop.org/app/ae4b8ec2-11ba-46c1-9e79-aeeccd717bdd",
    "title": "Bi-manual Locomanipulation on EngineAI T800",
@@ -51,6 +44,20 @@
    "date": "27.11.2026",
    "desc": "Teaching a humanoid robot to ski on flat and gently rising snow, with poles",
    "push_date": "2026-11-28"
+  },
+  {
+   "url": "https://sirop.org/app/bf8877a1-613c-4ac8-baa9-74706cdb2efc",
+   "title": "Development of a rung-grasping gripper to enable ladder climbing with the Magnecko quadruped.",
+   "date": "02.12.2026",
+   "desc": "Magnecko, RSL's magnetic climbing quadruped, can't climb features like ladders with magnetic adhesion alone. This thesis will design, build and test a gripper that lets Magnecko grasp ladder rungs securely, and may exten",
+   "push_date": "2026-12-03"
+  },
+  {
+   "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7",
+   "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper",
+   "date": "01.12.2026",
+   "desc": "LunarLeaper is a legged robot prototype for exploring lunar terrain that wheeled rovers cannot reach: crater rims, boulder fields, and steep, unconsolidated slopes. Crossing such terrain requires the robot to perceive th",
+   "push_date": "2026-12-03"
   }
  ],
  "error": null
