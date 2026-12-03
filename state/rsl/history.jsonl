@@ -88,3 +88,4 @@
 {"ts": "2026-12-02T16:39:55+01:00", "event": "removed", "url": "https://sirop.org/app/7df94e90-acb5-4877-a72f-41b469481bda", "title": "Learning Leg-Based Terrain Interaction Across Gravity Environments for quadrupeds using RL for lunar exploration"}
 {"ts": "2026-12-02T16:39:55+01:00", "event": "new", "url": "https://sirop.org/app/bf8877a1-613c-4ac8-baa9-74706cdb2efc", "title": "Development of a rung-grasping gripper to enable ladder climbing with the Magnecko quadruped.", "date": "02.12.2026"}
 {"ts": "2026-12-02T16:39:55+01:00", "event": "new", "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7", "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper", "date": "01.12.2026"}
+{"ts": "2026-12-03T21:12:48+01:00", "event": "removed", "url": "https://sirop.org/app/42e5b105-ce77-4299-8ebf-89eb5b1c46f9", "title": "Proprioceptive Lunar Regolith Characterization through Legged Locomotion"}
