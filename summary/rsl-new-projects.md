@@ -1,8 +1,13 @@
 # ETH RSL 新增在招项目汇总
 
-共 45 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
+共 47 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://rsl.ethz.ch/education-students/student-projects0/available-projects.html
+
+## 2026-12-05
+
+- [Do we need to talk? Scalable Distributed Collaborative Carrying](https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e)
+- [Collaborative Transportation with a Team of Heterogeneous Robots](https://sirop.org/app/c0b5371b-9c22-4974-aaf0-e219df87ce66)
 
 ## 2026-12-02
 

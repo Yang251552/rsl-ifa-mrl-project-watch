@@ -1,15 +1,8 @@
 {
- "run_at": "2026-12-04T14:47:26+01:00",
- "status": "NONE",
- "listed": 17,
+ "run_at": "2026-12-05T02:53:32+01:00",
+ "status": "NEW",
+ "listed": 19,
  "new": [
-  {
-   "url": "https://sirop.org/app/1f6ace63-f92d-48fd-b4cc-250a94316f00",
-   "title": "Learning to Ski: Reinforcement Learning for Humanoid Skiing with Poles",
-   "date": "27.11.2026",
-   "desc": "Teaching a humanoid robot to ski on flat and gently rising snow, with poles",
-   "push_date": "2026-11-28"
-  },
   {
    "url": "https://sirop.org/app/bf8877a1-613c-4ac8-baa9-74706cdb2efc",
    "title": "Development of a rung-grasping gripper to enable ladder climbing with the Magnecko quadruped.",
@@ -23,6 +16,20 @@
    "date": "01.12.2026",
    "desc": "LunarLeaper is a legged robot prototype for exploring lunar terrain that wheeled rovers cannot reach: crater rims, boulder fields, and steep, unconsolidated slopes. Crossing such terrain requires the robot to perceive th",
    "push_date": "2026-12-03"
+  },
+  {
+   "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e",
+   "title": "Do we need to talk? Scalable Distributed Collaborative Carrying",
+   "date": "04.12.2026",
+   "desc": "Collaborative carrying allows several robots to transport a shared object that would be difficult for one robot to move alone. Because their movements are coupled through the payload, the robots must coordinate while avo",
+   "push_date": "2026-12-05"
+  },
+  {
+   "url": "https://sirop.org/app/c0b5371b-9c22-4974-aaf0-e219df87ce66",
+   "title": "Collaborative Transportation with a Team of Heterogeneous Robots",
+   "date": "04.12.2026",
+   "desc": "Collaborative carrying lets several robots transport an object that would be difficult for one robot to move alone. Our published work [1] uses reinforcement learning, where a controller learns through trial and error in",
+   "push_date": "2026-12-05"
   }
  ],
  "error": null
