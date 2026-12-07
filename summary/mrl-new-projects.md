@@ -1,8 +1,12 @@
 # ETH MRL 新增在招项目汇总
 
-共 15 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/mrl/history.jsonl` 重新生成，请勿手改。
+共 16 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/mrl/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://mrl.ethz.ch/education/student-projects.html
+
+## 2026-12-07
+
+- [ASCENT: Accurate and Secure Contact Placement for Humanoid Bouldering](https://sirop.org/app/de2e3460-768a-4eba-a8c8-aac228e3922a)
 
 ## 2026-11-25
 

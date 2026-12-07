@@ -1,7 +1,15 @@
 {
- "run_at": "2026-12-07T02:16:19+01:00",
- "status": "NONE",
+ "run_at": "2026-12-07T14:48:29+01:00",
+ "status": "NEW",
  "listed": 4,
- "new": [],
+ "new": [
+  {
+   "url": "https://sirop.org/app/de2e3460-768a-4eba-a8c8-aac228e3922a",
+   "title": "ASCENT: Accurate and Secure Contact Placement for Humanoid Bouldering",
+   "date": "07.12.2026",
+   "desc": "This thesis will develop a humanoid policy that climbs a bouldering wall, with a focus on placing the feet precisely and securely on small holds. As a stretch goal, the project investigates whether actively looking at th",
+   "push_date": "2026-12-08"
+  }
+ ],
  "error": null
 }
