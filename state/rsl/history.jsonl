@@ -92,3 +92,4 @@
 {"ts": "2026-12-05T02:53:32+01:00", "event": "new", "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e", "title": "Do we need to talk? Scalable Distributed Collaborative Carrying", "date": "04.12.2026"}
 {"ts": "2026-12-05T02:53:32+01:00", "event": "new", "url": "https://sirop.org/app/c0b5371b-9c22-4974-aaf0-e219df87ce66", "title": "Collaborative Transportation with a Team of Heterogeneous Robots", "date": "04.12.2026"}
 {"ts": "2026-12-06T13:11:27+01:00", "event": "removed", "url": "https://sirop.org/app/09e4302c-2b09-4174-b0ff-2891e8d8755b", "title": "Dynamics and Learning-Based Control of Parallel Mechanisms for LEO Applications"}
+{"ts": "2026-12-08T07:28:11+01:00", "event": "new", "url": "https://sirop.org/app/3a13daaf-d227-4a86-a776-b0e955047158", "title": "Skiing Quadruped: Hardware and Learned Control for a Legged Robot on Snow", "date": "07.12.2026"}
