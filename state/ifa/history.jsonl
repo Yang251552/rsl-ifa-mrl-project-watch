@@ -60,3 +60,4 @@
 {"ts": "2026-12-01T09:58:58+01:00", "event": "new", "url": "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a", "title": "Learning to Steer Constrained Followers in Bilevel Problems", "date": "30.11.2026"}
 {"ts": "2026-12-02T16:39:56+01:00", "event": "removed", "url": "https://sirop.org/app/72b24682-bdab-41cd-bd69-1b5f222508e2", "title": "Optimal Test-Time Fine-Tuning of LLMs"}
 {"ts": "2026-12-07T14:48:28+01:00", "event": "removed", "url": "https://sirop.org/app/cbd3872d-138f-4971-91e6-2fdd832f7244", "title": "Millimetre Ground Truth for a Snooker-Playing Robot"}
+{"ts": "2026-12-09T05:08:40+01:00", "event": "new", "url": "https://sirop.org/app/a72ae24e-495e-4610-ab21-bc1d0645e088", "title": "Online Decision-Making for Multicommodity Routing", "date": "08.12.2026"}

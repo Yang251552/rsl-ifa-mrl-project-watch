@@ -1,14 +1,14 @@
 {
- "run_at": "2026-12-08T07:28:12+01:00",
- "status": "NONE",
- "listed": 36,
+ "run_at": "2026-12-09T05:08:40+01:00",
+ "status": "NEW",
+ "listed": 37,
  "new": [
   {
-   "url": "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a",
-   "title": "Learning to Steer Constrained Followers in Bilevel Problems",
-   "date": "30.11.2026",
-   "desc": "This project develops bilevel optimization algorithms for hierarchical control problems with constrained, black-box followers whose equilibrium responses can be nonsmooth. Building on our recently proposed algorithm, Bil",
-   "push_date": "2026-12-02"
+   "url": "https://sirop.org/app/a72ae24e-495e-4610-ab21-bc1d0645e088",
+   "title": "Online Decision-Making for Multicommodity Routing",
+   "date": "08.12.2026",
+   "desc": "On-demand mobility services are increasingly used in urban transportation systems. Hence, efficient routing and rebalancing algorithms can help reduce congestion and emissions. This project formulates multicommodity rout",
+   "push_date": "2026-12-09"
   }
  ],
  "error": null
