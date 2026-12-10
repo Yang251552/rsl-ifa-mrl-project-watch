@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T05:08:40+01:00",
+ "updated": "2026-12-10T09:20:54+01:00",
  "seen": {
+  "https://sirop.org/app/c7b69b2b-7ca5-4d1c-a3ae-03bbeb00effb": "In Situ Machine Learning Based Anomaly Detection and Quality Prediction in Robotic 3D Printing",
   "https://sirop.org/app/a72ae24e-495e-4610-ab21-bc1d0645e088": "Online Decision-Making for Multicommodity Routing",
   "https://sirop.org/app/2ea8810a-0b17-4d23-9eef-0bab34ba512a": "Learning to Steer Constrained Followers in Bilevel Problems",
-  "https://sirop.org/app/ab476f30-5b8a-4413-b298-6e67f3f064e9": "The \"Give-and-Take\" in Recommender Systems: A Karma Economy for Fair Visibility Allocation",
   "https://sirop.org/app/3ccb4001-cfac-4186-83f3-18611422898c": "Learning Storage Functions for Power System Stability",
   "https://sirop.org/app/e09c7847-4d4f-4dd4-b4e1-9dd691f474be": "Decision Support in Railway Timetable Optimization",
   "https://sirop.org/app/3e4dbe80-cf88-450a-a4d7-217a67b5c901": "Algorithmic Search for Universal Decentralized Stability Certificates of Converter-Dominated Grids",
@@ -16,7 +16,6 @@
   "https://sirop.org/app/401b59c5-133c-47e4-97b9-091ad8709f2e": "Learning Hard Safety Constraints from Human Motion Data",
   "https://sirop.org/app/bba07ad3-2218-4ee4-a8c4-d3cf17061964": "Integrated-FEA Path Planning for Non-Planar 3D Printing",
   "https://sirop.org/app/a6463803-79c4-408b-96d0-acda0c3b4b9c": "Optimal Placement of Grid-Forming Converters for Grid Strength Enhancement",
-  "https://sirop.org/app/c7b69b2b-7ca5-4d1c-a3ae-03bbeb00effb": "In Situ Machine Learning Based Anomaly Detection and Quality Prediction in Robotic 3D Printing",
   "https://sirop.org/app/41790be6-a4f8-4455-a2c2-8501397fe788": "Train, Certify, Repeat: Robot Policies that Provably Survive the Sim-to-Real Gap",
   "https://sirop.org/app/48413918-602b-4e73-92e9-3f9f7f57e89f": "Retraction Modeling and Control of FFF Processes",
   "https://sirop.org/app/cfb003cd-4d90-430b-b6ea-f927574187c9": "Humanoid Soccer Skill Retargeting through Interaction Meshes",

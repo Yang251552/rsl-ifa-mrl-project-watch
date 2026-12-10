@@ -1,8 +1,12 @@
 # ETH RSL 新增在招项目汇总
 
-共 48 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
+共 49 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/rsl/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://rsl.ethz.ch/education-students/student-projects0/available-projects.html
+
+## 2026-12-10
+
+- [Humanoid Olympic Weightlifting](https://sirop.org/app/3af6b48a-9266-4a52-965c-1fa907ec3a40)
 
 ## 2026-12-08
 

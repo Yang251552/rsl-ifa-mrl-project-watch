@@ -1,22 +1,8 @@
 {
- "run_at": "2026-12-09T05:08:38+01:00",
- "status": "NONE",
+ "run_at": "2026-12-10T09:20:54+01:00",
+ "status": "NEW",
  "listed": 17,
  "new": [
-  {
-   "url": "https://sirop.org/app/bf8877a1-613c-4ac8-baa9-74706cdb2efc",
-   "title": "Development of a rung-grasping gripper to enable ladder climbing with the Magnecko quadruped.",
-   "date": "02.12.2026",
-   "desc": "Magnecko, RSL's magnetic climbing quadruped, can't climb features like ladders with magnetic adhesion alone. This thesis will design, build and test a gripper that lets Magnecko grasp ladder rungs securely, and may exten",
-   "push_date": "2026-12-03"
-  },
-  {
-   "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7",
-   "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper",
-   "date": "01.12.2026",
-   "desc": "LunarLeaper is a legged robot prototype for exploring lunar terrain that wheeled rovers cannot reach: crater rims, boulder fields, and steep, unconsolidated slopes. Crossing such terrain requires the robot to perceive th",
-   "push_date": "2026-12-03"
-  },
   {
    "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e",
    "title": "Do we need to talk? Scalable Distributed Collaborative Carrying",
@@ -37,6 +23,13 @@
    "date": "07.12.2026",
    "desc": "Adapt Quadruped to be able to ski",
    "push_date": "2026-12-09"
+  },
+  {
+   "url": "https://sirop.org/app/3af6b48a-9266-4a52-965c-1fa907ec3a40",
+   "title": "Humanoid Olympic Weightlifting",
+   "date": "09.12.2026",
+   "desc": "Can a humanoid lift more than its nominal payload by moving like a weightlifter? You will teach the EngineAI PM01 the snatch and clean & jerk in simulation and on hardware, and study how close the robot's best lifting mo",
+   "push_date": "2026-12-11"
   }
  ],
  "error": null

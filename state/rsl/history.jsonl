@@ -95,3 +95,5 @@
 {"ts": "2026-12-08T07:28:11+01:00", "event": "new", "url": "https://sirop.org/app/3a13daaf-d227-4a86-a776-b0e955047158", "title": "Skiing Quadruped: Hardware and Learned Control for a Legged Robot on Snow", "date": "07.12.2026"}
 {"ts": "2026-12-09T05:08:38+01:00", "event": "removed", "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7", "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper"}
 {"ts": "2026-12-09T05:08:38+01:00", "event": "removed", "url": "https://sirop.org/app/aaeada9b-73b0-4029-a348-8a10a6c1e3c5", "title": "Force-Reactive Locomanipulation"}
+{"ts": "2026-12-10T09:20:54+01:00", "event": "removed", "url": "https://sirop.org/app/6bb47bf6-eb52-4fb4-a488-dcf0b581eef9", "title": "Student Projects in Collaborative Transportation"}
+{"ts": "2026-12-10T09:20:54+01:00", "event": "new", "url": "https://sirop.org/app/3af6b48a-9266-4a52-965c-1fa907ec3a40", "title": "Humanoid Olympic Weightlifting", "date": "09.12.2026"}
