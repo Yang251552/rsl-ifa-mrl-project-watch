@@ -1,22 +1,8 @@
 {
- "run_at": "2026-12-11T10:45:56+01:00",
+ "run_at": "2026-12-12T11:10:06+01:00",
  "status": "NONE",
- "listed": 16,
+ "listed": 14,
  "new": [
-  {
-   "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e",
-   "title": "Do we need to talk? Scalable Distributed Collaborative Carrying",
-   "date": "04.12.2026",
-   "desc": "Collaborative carrying allows several robots to transport a shared object that would be difficult for one robot to move alone. Because their movements are coupled through the payload, the robots must coordinate while avo",
-   "push_date": "2026-12-05"
-  },
-  {
-   "url": "https://sirop.org/app/c0b5371b-9c22-4974-aaf0-e219df87ce66",
-   "title": "Collaborative Transportation with a Team of Heterogeneous Robots",
-   "date": "04.12.2026",
-   "desc": "Collaborative carrying lets several robots transport an object that would be difficult for one robot to move alone. Our published work [1] uses reinforcement learning, where a controller learns through trial and error in",
-   "push_date": "2026-12-05"
-  },
   {
    "url": "https://sirop.org/app/3a13daaf-d227-4a86-a776-b0e955047158",
    "title": "Skiing Quadruped: Hardware and Learned Control for a Legged Robot on Snow",
