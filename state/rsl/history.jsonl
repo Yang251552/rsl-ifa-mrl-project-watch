@@ -100,3 +100,5 @@
 {"ts": "2026-12-11T10:45:56+01:00", "event": "removed", "url": "https://sirop.org/app/ae4b8ec2-11ba-46c1-9e79-aeeccd717bdd", "title": "Bi-manual Locomanipulation on EngineAI T800"}
 {"ts": "2026-12-12T11:10:06+01:00", "event": "removed", "url": "https://sirop.org/app/5a444895-0156-410b-9691-c486c2ea1380", "title": "Agentic Mapping"}
 {"ts": "2026-12-12T11:10:06+01:00", "event": "removed", "url": "https://sirop.org/app/bcfdc55b-485d-4ede-968b-a7515b331d60", "title": "Embodied, Agentic AI"}
+{"ts": "2026-12-15T15:42:21+01:00", "event": "removed", "url": "https://sirop.org/app/1f6ace63-f92d-48fd-b4cc-250a94316f00", "title": "Learning to Ski: Reinforcement Learning for Humanoid Skiing with Poles"}
+{"ts": "2026-12-15T15:42:21+01:00", "event": "removed", "url": "https://sirop.org/app/b5b28f92-2191-4b2d-8b6f-24633c38eca8", "title": "Steady Head, Agile Body: Learning Active Head Stabilization for Legged Robots"}
