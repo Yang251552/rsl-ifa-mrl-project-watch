@@ -1,15 +1,7 @@
 {
- "run_at": "2026-12-15T15:42:22+01:00",
+ "run_at": "2026-12-16T09:56:35+01:00",
  "status": "NONE",
  "listed": 35,
- "new": [
-  {
-   "url": "https://sirop.org/app/a72ae24e-495e-4610-ab21-bc1d0645e088",
-   "title": "Online Decision-Making for Multicommodity Routing",
-   "date": "08.12.2026",
-   "desc": "On-demand mobility services are increasingly used in urban transportation systems. Hence, efficient routing and rebalancing algorithms can help reduce congestion and emissions. This project formulates multicommodity rout",
-   "push_date": "2026-12-09"
-  }
- ],
+ "new": [],
  "error": null
 }
