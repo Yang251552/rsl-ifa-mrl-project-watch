@@ -102,3 +102,5 @@
 {"ts": "2026-12-12T11:10:06+01:00", "event": "removed", "url": "https://sirop.org/app/bcfdc55b-485d-4ede-968b-a7515b331d60", "title": "Embodied, Agentic AI"}
 {"ts": "2026-12-15T15:42:21+01:00", "event": "removed", "url": "https://sirop.org/app/1f6ace63-f92d-48fd-b4cc-250a94316f00", "title": "Learning to Ski: Reinforcement Learning for Humanoid Skiing with Poles"}
 {"ts": "2026-12-15T15:42:21+01:00", "event": "removed", "url": "https://sirop.org/app/b5b28f92-2191-4b2d-8b6f-24633c38eca8", "title": "Steady Head, Agile Body: Learning Active Head Stabilization for Legged Robots"}
+{"ts": "2026-12-17T23:52:54+01:00", "event": "removed", "url": "https://sirop.org/app/3a13daaf-d227-4a86-a776-b0e955047158", "title": "Skiing Quadruped: Hardware and Learned Control for a Legged Robot on Snow"}
+{"ts": "2026-12-17T23:52:54+01:00", "event": "new", "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7", "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper", "date": "17.12.2026"}

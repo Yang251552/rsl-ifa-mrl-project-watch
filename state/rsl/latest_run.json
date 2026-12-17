@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-17T11:03:57+01:00",
- "status": "NONE",
+ "run_at": "2026-12-17T23:52:54+01:00",
+ "status": "NEW",
  "listed": 12,
  "new": [
   {
@@ -9,6 +9,13 @@
    "date": "09.12.2026",
    "desc": "Can a humanoid lift more than its nominal payload by moving like a weightlifter? You will teach the EngineAI PM01 the snatch and clean & jerk in simulation and on hardware, and study how close the robot's best lifting mo",
    "push_date": "2026-12-11"
+  },
+  {
+   "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7",
+   "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper",
+   "date": "17.12.2026",
+   "desc": "LunarLeaper is a legged robot prototype for exploring lunar terrain that wheeled rovers cannot reach: crater rims, boulder fields, and steep, unconsolidated slopes. Crossing such terrain requires the robot to perceive th",
+   "push_date": "2026-12-18"
   }
  ],
  "error": null
