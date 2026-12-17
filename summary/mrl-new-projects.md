@@ -1,8 +1,12 @@
 # ETH MRL 新增在招项目汇总
 
-共 16 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/mrl/history.jsonl` 重新生成，请勿手改。
+共 17 个，按检出日期（瑞士时间）分组，新的在上。每次检查后由 GitHub Actions 从 `state/mrl/history.jsonl` 重新生成，请勿手改。
 
 当前在挂列表：https://mrl.ethz.ch/education/student-projects.html
+
+## 2026-12-17
+
+- [Learning-Based Drilling](https://sirop.org/app/8e7143e7-7b07-4e48-8f9f-12c02710e7c8)
 
 ## 2026-12-07
 

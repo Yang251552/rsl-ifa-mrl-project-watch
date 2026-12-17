@@ -1,7 +1,15 @@
 {
- "run_at": "2026-12-16T09:56:35+01:00",
- "status": "NONE",
- "listed": 4,
- "new": [],
+ "run_at": "2026-12-17T01:57:41+01:00",
+ "status": "NEW",
+ "listed": 5,
+ "new": [
+  {
+   "url": "https://sirop.org/app/8e7143e7-7b07-4e48-8f9f-12c02710e7c8",
+   "title": "Learning-Based Drilling",
+   "date": "16.12.2026",
+   "desc": "Contact-rich robotic manipulation remains challenging, particularly for tasks requiring sustained force application like drilling. This thesis investigates the feasibility and data requirements of learning-based methods ",
+   "push_date": "2026-12-17"
+  }
+ ],
  "error": null
 }
