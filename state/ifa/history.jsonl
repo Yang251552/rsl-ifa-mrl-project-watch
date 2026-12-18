@@ -63,3 +63,4 @@
 {"ts": "2026-12-09T05:08:40+01:00", "event": "new", "url": "https://sirop.org/app/a72ae24e-495e-4610-ab21-bc1d0645e088", "title": "Online Decision-Making for Multicommodity Routing", "date": "08.12.2026"}
 {"ts": "2026-12-10T09:20:54+01:00", "event": "removed", "url": "https://sirop.org/app/ab476f30-5b8a-4413-b298-6e67f3f064e9", "title": "The \"Give-and-Take\" in Recommender Systems: A Karma Economy for Fair Visibility Allocation"}
 {"ts": "2026-12-14T09:37:49+01:00", "event": "removed", "url": "https://sirop.org/app/401b59c5-133c-47e4-97b9-091ad8709f2e", "title": "Learning Hard Safety Constraints from Human Motion Data"}
+{"ts": "2026-12-18T23:52:20+01:00", "event": "removed", "url": "https://sirop.org/app/3565e644-2a16-4a8b-8325-52dc596ea2e3", "title": "Benchmarking Traffic Control Algorithms on Urban and Highway Networks"}

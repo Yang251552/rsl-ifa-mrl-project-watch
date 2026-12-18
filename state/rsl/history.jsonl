@@ -104,3 +104,4 @@
 {"ts": "2026-12-15T15:42:21+01:00", "event": "removed", "url": "https://sirop.org/app/b5b28f92-2191-4b2d-8b6f-24633c38eca8", "title": "Steady Head, Agile Body: Learning Active Head Stabilization for Legged Robots"}
 {"ts": "2026-12-17T23:52:54+01:00", "event": "removed", "url": "https://sirop.org/app/3a13daaf-d227-4a86-a776-b0e955047158", "title": "Skiing Quadruped: Hardware and Learned Control for a Legged Robot on Snow"}
 {"ts": "2026-12-17T23:52:54+01:00", "event": "new", "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7", "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper", "date": "17.12.2026"}
+{"ts": "2026-12-18T23:52:19+01:00", "event": "removed", "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e", "title": "Do we need to talk? Scalable Distributed Collaborative Carrying"}
