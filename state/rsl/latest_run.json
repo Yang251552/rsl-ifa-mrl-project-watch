@@ -1,15 +1,8 @@
 {
- "run_at": "2026-12-17T23:52:54+01:00",
- "status": "NEW",
+ "run_at": "2026-12-18T10:50:07+01:00",
+ "status": "NONE",
  "listed": 12,
  "new": [
-  {
-   "url": "https://sirop.org/app/3af6b48a-9266-4a52-965c-1fa907ec3a40",
-   "title": "Humanoid Olympic Weightlifting",
-   "date": "09.12.2026",
-   "desc": "Can a humanoid lift more than its nominal payload by moving like a weightlifter? You will teach the EngineAI PM01 the snatch and clean & jerk in simulation and on hardware, and study how close the robot's best lifting mo",
-   "push_date": "2026-12-11"
-  },
   {
    "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7",
    "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper",
