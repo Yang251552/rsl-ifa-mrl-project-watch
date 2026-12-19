@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-18T23:52:19+01:00",
- "status": "NONE",
- "listed": 11,
+ "run_at": "2026-12-19T10:25:10+01:00",
+ "status": "NEW",
+ "listed": 12,
  "new": [
   {
    "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7",
@@ -9,6 +9,13 @@
    "date": "17.12.2026",
    "desc": "LunarLeaper is a legged robot prototype for exploring lunar terrain that wheeled rovers cannot reach: crater rims, boulder fields, and steep, unconsolidated slopes. Crossing such terrain requires the robot to perceive th",
    "push_date": "2026-12-18"
+  },
+  {
+   "url": "https://sirop.org/app/356c55e8-a5eb-447b-a7d6-ae3f2fd35c56",
+   "title": "Bridging the Reachability Gap: Learned Dynamics for Loco-Manipulator Guidance of RL based Whole-Body Control",
+   "date": "18.12.2026",
+   "desc": "Human demonstrations collected with free-floating grippers capture natural manipulation intent without robot-specific constraints, but often contain motions that are physically unreachable for real robotic platforms. Thi",
+   "push_date": "2026-12-20"
   }
  ],
  "error": null
