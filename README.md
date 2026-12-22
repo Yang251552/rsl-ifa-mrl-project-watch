@@ -1,14 +1,15 @@
 # rsl-ifa-mrl-project-watch
 
-GitHub Actions 每天抓 ETH 三个实验室（RSL、IfA、MRL）在招学生项目的 JSON feed，与各自的快照 diff，把结果写进 `state/<lab>/latest_run.json`，供每天 07:00 的两个读取方免鉴权读取：Cowork 云端定时任务（提示词见文末，Mac 关机也能推送）和本机 Claude Code 定时任务 `rsl-daily-md`（另外把新项目的 SiROP 详情整页存成本地 MD）。云端和本机都抓不动 sirop.org 的 Cloudflare 页面，公开 feed 由 Actions runner 抓。2026-09-29 之前只监测 RSL（仓名 `rsl-project-watch`，RSL 状态在 `state/` 根下）。
+GitHub Actions 每天抓 ETH 四个实验室（RSL、IfA、MRL、SRL）在招学生项目的 JSON feed，与各自的快照 diff，把结果写进 `state/<lab>/latest_run.json`，供每天 07:00 的两个读取方免鉴权读取：Cowork 云端定时任务（提示词见文末，Mac 关机也能推送）和本机 Claude Code 定时任务 `rsl-daily-md`（另外把新项目的 SiROP 详情整页存成本地 MD）。云端和本机都抓不动 sirop.org 的 Cloudflare 页面，公开 feed 由 Actions runner 抓。2026-09-29 之前只监测 RSL（仓名 `rsl-project-watch`，RSL 状态在 `state/` 根下）；SRL 从 2026-12-22 起监测，仓名不变。
 
-同一个 job 依次检查三个实验室，状态互相独立（一个抓取失败不影响另两个）；下文字段与规则对三者都适用：
+同一个 job 依次检查四个实验室，状态互相独立（一个抓取失败不影响其余几个）；下文字段与规则对四者都适用：
 
 | 实验室 | 数据源 | 状态目录 | 新增汇总 |
 |---|---|---|---|
 | RSL（`python3 check_rsl_ifa_mrl_projects.py`） | [页面](https://rsl.ethz.ch/education-students/student-projects0/available-projects.html) 自带的 rssreader feed | `state/rsl/` | [`summary/rsl-new-projects.md`](summary/rsl-new-projects.md) |
 | IfA（`… ifa`） | [页面](https://control.ee.ethz.ch/education/sa-ma-projects.html) 嵌入的 SiROP feed `7be87bdc…` | `state/ifa/` | [`summary/ifa-new-projects.md`](summary/ifa-new-projects.md) |
 | MRL（`… mrl`） | [页面](https://mrl.ethz.ch/education/student-projects.html) 嵌入的 SiROP feed `c44dcc20…` | `state/mrl/` | [`summary/mrl-new-projects.md`](summary/mrl-new-projects.md) |
+| SRL（`… srl`） | [页面](https://srl.ethz.ch/education/student-projects.html) 嵌入的 SiROP feed `2377f179…` | `state/srl/` | [`summary/srl-new-projects.md`](summary/srl-new-projects.md) |
 
 MRL 的 feed 里也有登记在 RSL 名下的联合指导题，所以同一个 url 可能同时出现在 RSL 和 MRL；读取方按 url 去重。SiROP 的发布日期已转成与 RSL 相同的 `DD.MM.YYYY`。
 
@@ -37,20 +38,22 @@ feed 为空按正常的 `NONE` 处理（`listed` 为 0，job 不报红），但�
 
 改了这一节后，要在 Cowork 里手动粘贴替换，Cowork 不会自动读取本文件。
 
-每天早上 7 点检查 ETH 三个实验室——RSL（Robotic Systems Lab）、IfA（Automatic Control Laboratory）、MRL（Mobile Robotics Lab）——有没有新增的在招学生项目。结果直接写在回复正文里，不要创建任何文件；用中文，项目英文标题原样保留（那是找项目的唯一标识，不要翻译）。
+每天早上 7 点检查 ETH 四个实验室——RSL（Robotic Systems Lab）、IfA（Automatic Control Laboratory）、MRL（Mobile Robotics Lab）、SRL（Soft Robotics Lab）——有没有新增的在招学生项目。结果直接写在回复正文里，不要创建任何文件；用中文，项目英文标题原样保留（那是找项目的唯一标识，不要翻译）。
 
-取数（唯一数据来源；不要自己抓实验室页面或 sirop.org，云端会 403）。三条命令逐条单独跑，依次是 RSL、IfA、MRL：
+取数（唯一数据来源；不要自己抓实验室页面或 sirop.org，云端会 403）。四条命令逐条单独跑，依次是 RSL、IfA、MRL、SRL：
 
     curl -fsS https://raw.githubusercontent.com/Yang251552/rsl-ifa-mrl-project-watch/main/state/rsl/latest_run.json
     curl -fsS https://raw.githubusercontent.com/Yang251552/rsl-ifa-mrl-project-watch/main/state/ifa/latest_run.json
     curl -fsS https://raw.githubusercontent.com/Yang251552/rsl-ifa-mrl-project-watch/main/state/mrl/latest_run.json
+    curl -fsS https://raw.githubusercontent.com/Yang251552/rsl-ifa-mrl-project-watch/main/state/srl/latest_run.json
 
 各实验室的页面链接（下文要附页面链接时用对应的那个）：
 - RSL：https://rsl.ethz.ch/education-students/student-projects0/available-projects.html
 - IfA：https://control.ee.ethz.ch/education/sa-ma-projects.html
 - MRL：https://mrl.ethz.ch/education/student-projects.html
+- SRL：https://srl.ethz.ch/education/student-projects.html
 
-今天 = `TZ=Europe/Zurich date +%F`。按 RSL → IfA → MRL 的顺序处理：
+今天 = `TZ=Europe/Zurich date +%F`。按 RSL → IfA → MRL → SRL 的顺序处理：
 
 1. 某个实验室的 curl 失败或不是合法 JSON → 这个实验室只写一行「ETH <实验室>：取数失败」并附它的页面链接，跳过它的第 2、3 步，其余实验室照常。**绝不编造项目。**
 2. 挑各自 `new` 里 `push_date` 等于今天的条目。有 → 标题「🔔 ETH <实验室> 新增 N 个在招项目」，逐个两行：`title` 原样一行、`url` 一行，不筛选、不加描述。MRL 的列表里也有登记在 RSL 名下的联合指导题：同一个 url 在 RSL 和 MRL 都有时只在 RSL 下列一次，`title` 那行末尾加「（也在 MRL 列表）」，MRL 的 N 不计它。先按顺序写完所有实验室的这一步，再写第 3 步。
@@ -59,5 +62,5 @@ feed 为空按正常的 `NONE` 处理（`listed` 为 0，job 不报红），但�
    - `status` 是 `FETCH_FAILED` → 「ETH <实验室>：最近一次抓取失败，快照未改动」（`error` 非空就附上），附它的页面链接。
    - `status` 是 `BASELINE` → 「ETH <实验室>：快照已重建，共 <listed> 个在挂项目，重建时已在挂的不算新增。」
    - 第 2 步这个实验室一条都没有 → 「ETH <实验室>：当前没有最新的在招项目。」
-   几个实验室落在同一句、且除实验室名外一字不差时合并成一行，实验室名用「、」连写，例如「ETH RSL、IfA、MRL：当前没有最新的在招项目。」
-4. 最后单独一行，原样照抄：「📄 历次新增汇总（按日期）：RSL https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/rsl-new-projects.md · IfA https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/ifa-new-projects.md · MRL https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/mrl-new-projects.md」。不要再列 `push_date` 早于今天的条目，它们都在这些汇总里。
+   几个实验室落在同一句、且除实验室名外一字不差时合并成一行，实验室名用「、」连写，例如「ETH RSL、IfA、MRL、SRL：当前没有最新的在招项目。」
+4. 最后单独一行，原样照抄：「📄 历次新增汇总（按日期）：RSL https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/rsl-new-projects.md · IfA https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/ifa-new-projects.md · MRL https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/mrl-new-projects.md · SRL https://github.com/Yang251552/rsl-ifa-mrl-project-watch/blob/main/summary/srl-new-projects.md」。不要再列 `push_date` 早于今天的条目，它们都在这些汇总里。

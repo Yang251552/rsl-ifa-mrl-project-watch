@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Daily check of ETH RSL / IfA / MRL available student projects — GitHub Actions edition.
+"""Daily check of ETH RSL / IfA / MRL / SRL available student projects — GitHub Actions edition.
 
-Fetches the lab's JSON feed (RSL: its page's rssreader feed; IfA, MRL: the SiROP feed their
+Fetches the lab's JSON feed (RSL: its page's rssreader feed; IfA, MRL, SRL: the SiROP feed their
 student-project pages embed), diffs it against state/<lab>/seen.json, and writes the
 outcome to state/<lab>/latest_run.json, which the 07:00 local task reads through
 raw.githubusercontent.com. The snapshot is overwritten ONLY on a successful, non-empty
@@ -9,7 +9,7 @@ fetch, so a network blip or endpoint change can't flood the next run with false 
 entries. Every run that gets a feed also regenerates summary/<lab>-new-projects.md, the
 human-readable list of every detection, from state/<lab>/history.jsonl.
 
-    python3 check_rsl_ifa_mrl_projects.py [ifa|mrl]  # run the check for RSL (default) or that lab
+    python3 check_rsl_ifa_mrl_projects.py [ifa|mrl|srl]  # run the check for RSL (default) or that lab
     python3 check_rsl_ifa_mrl_projects.py --selftest # run the logic self-check
 """
 import datetime
@@ -28,6 +28,8 @@ LABS = {  # lab: (name, feed, page)
             "https://control.ee.ethz.ch/education/sa-ma-projects.html"),
     "mrl": ("ETH MRL", SIROP.format("c44dcc20-71f4-4260-9718-cd716be33097"),
             "https://mrl.ethz.ch/education/student-projects.html"),
+    "srl": ("ETH SRL", SIROP.format("2377f179-9336-47ea-bd42-8f66403b7637"),
+            "https://srl.ethz.ch/education/student-projects.html"),
 }
 _pos = [a for a in sys.argv[1:] if not a.startswith("-")]
 LAB = _pos[0] if _pos else "rsl"

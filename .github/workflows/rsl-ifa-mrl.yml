@@ -25,6 +25,9 @@ jobs:
       - if: ${{ !cancelled() }}
         run: python3 check_rsl_ifa_mrl_projects.py mrl
         timeout-minutes: 3
+      - if: ${{ !cancelled() }}
+        run: python3 check_rsl_ifa_mrl_projects.py srl
+        timeout-minutes: 3
       - name: Commit state
         # Publish failed runs too, so the local task reports the failure instead of stale data.
         if: ${{ !cancelled() }}
@@ -32,5 +35,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state summary
-          git diff --cached --quiet || git commit -m "rsl: $(jq -r .status state/rsl/latest_run.json) · ifa: $(jq -r .status state/ifa/latest_run.json) · mrl: $(jq -r .status state/mrl/latest_run.json)"
+          git diff --cached --quiet || git commit -m "rsl: $(jq -r .status state/rsl/latest_run.json) · ifa: $(jq -r .status state/ifa/latest_run.json) · mrl: $(jq -r .status state/mrl/latest_run.json) · srl: $(jq -r .status state/srl/latest_run.json)"
           git pull --rebase && git push
