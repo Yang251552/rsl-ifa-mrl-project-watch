@@ -106,3 +106,4 @@
 {"ts": "2026-12-17T23:52:54+01:00", "event": "new", "url": "https://sirop.org/app/690a40a1-5e33-418f-aa8b-005fc26fbaf7", "title": "Depth-Based Rough Terrain Locomotion for LunarLeaper", "date": "17.12.2026"}
 {"ts": "2026-12-18T23:52:19+01:00", "event": "removed", "url": "https://sirop.org/app/e54758c6-c231-4b34-95e6-4d82a4d9ec5e", "title": "Do we need to talk? Scalable Distributed Collaborative Carrying"}
 {"ts": "2026-12-19T10:25:10+01:00", "event": "new", "url": "https://sirop.org/app/356c55e8-a5eb-447b-a7d6-ae3f2fd35c56", "title": "Bridging the Reachability Gap: Learned Dynamics for Loco-Manipulator Guidance of RL based Whole-Body Control", "date": "18.12.2026"}
+{"ts": "2026-12-22T21:50:29+01:00", "event": "removed", "url": "https://sirop.org/app/bebebe97-e518-43ce-8493-b661f7ef7af2", "title": "Head in the Game: Active Perception for Humanoid Soccer Kicks"}

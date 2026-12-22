@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-22T21:50:31+01:00",
+ "seen": {
+  "https://sirop.org/app/f55aaf72-9c6f-4bde-91e5-e88c0cbb8ad1": "3D Bioprinting of Skeletal Muscle: Neuromuscular Models of Duchenne Muscular Dystrophy",
+  "https://sirop.org/app/04b363a6-7089-4665-beff-59fa23b0adec": "Silver Nanoparticle-Based Platforms for Thermal Modulation and Glucose Sensing in Engineered Muscle Tissues",
+  "https://sirop.org/app/4c8feda3-7d51-48e3-9655-d32d2e3289bf": "Encasing Bio-actuators for Real-World Usability of Bio-hybrid Robots",
+  "https://sirop.org/app/a76cb03d-e64d-4cbc-bd5c-d8fb73242194": "Electrostatic Actuators for Automation Systems",
+  "https://sirop.org/app/35d5b8e4-c36d-4a81-bf8b-9afcdec65236": "Iterative Design of Soft Electrostatic Actuators for Medical Robotics",
+  "https://sirop.org/app/f39796ba-d0e9-4db5-8fbd-a1ff239d6e02": "Advancing Soft Robot Modeling: Integrating Physics, Optimization, and Control",
+  "https://sirop.org/app/19eb5c3c-e289-4f2a-a92c-d93c63b34c2b": "Reading the Optimizer: Selecting Offline RL Policies Without Online Evaluation"
+ }
+}
