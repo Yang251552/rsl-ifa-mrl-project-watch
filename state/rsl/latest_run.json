@@ -1,15 +1,7 @@
 {
- "run_at": "2026-12-26T23:50:48+01:00",
+ "run_at": "2026-12-27T11:29:41+01:00",
  "status": "NONE",
  "listed": 10,
- "new": [
-  {
-   "url": "https://sirop.org/app/356c55e8-a5eb-447b-a7d6-ae3f2fd35c56",
-   "title": "Bridging the Reachability Gap: Learned Dynamics for Loco-Manipulator Guidance of RL based Whole-Body Control",
-   "date": "18.12.2026",
-   "desc": "Human demonstrations collected with free-floating grippers capture natural manipulation intent without robot-specific constraints, but often contain motions that are physically unreachable for real robotic platforms. Thi",
-   "push_date": "2026-12-20"
-  }
- ],
+ "new": [],
  "error": null
 }
