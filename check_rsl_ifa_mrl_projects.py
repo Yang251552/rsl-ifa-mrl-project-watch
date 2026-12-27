@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""Daily check of ETH RSL / IfA / MRL / SRL available student projects — GitHub Actions edition.
+"""Daily check of ETH RSL / IfA / MRL / SRL and EPFL LMTS / CREATE available student projects —
+GitHub Actions edition.
 
 Fetches the lab's JSON feed (RSL: its page's rssreader feed; IfA, MRL, SRL: the SiROP feed their
-student-project pages embed), diffs it against state/<lab>/seen.json, and writes the
+student-project pages embed) or parses its web page (LMTS, CREATE: epfl_projects.py), diffs it against state/<lab>/seen.json, and writes the
 outcome to state/<lab>/latest_run.json, which the 07:00 local task reads through
 raw.githubusercontent.com. The snapshot is overwritten ONLY on a successful, non-empty
 fetch, so a network blip or endpoint change can't flood the next run with false "new"
 entries. Every run that gets a feed also regenerates summary/<lab>-new-projects.md, the
 human-readable list of every detection, from state/<lab>/history.jsonl.
 
-    python3 check_rsl_ifa_mrl_projects.py [ifa|mrl|srl]  # run the check for RSL (default) or that lab
+    python3 check_rsl_ifa_mrl_projects.py [ifa|mrl|srl|lmts|create]  # run the check for RSL (default) or that lab
     python3 check_rsl_ifa_mrl_projects.py --selftest # run the logic self-check
 """
 import datetime
@@ -19,8 +20,10 @@ import re
 import sys
 import urllib.request
 
+import epfl_projects
+
 SIROP = "https://feeds.sirop.org/{0[0]}{0[1]}/{0[2]}{0[3]}/{0}/{0}.json"
-LABS = {  # lab: (name, feed, page)
+LABS = {  # lab: (name, feed or None for a page epfl_projects parses, page)
     "rsl": ("ETH RSL",
             "https://rsl.ethz.ch/education-students/student-projects0/available-projects/_jcr_content/par/rssreader.rssfeed.json",
             "https://rsl.ethz.ch/education-students/student-projects0/available-projects.html"),
@@ -30,6 +33,8 @@ LABS = {  # lab: (name, feed, page)
             "https://mrl.ethz.ch/education/student-projects.html"),
     "srl": ("ETH SRL", SIROP.format("2377f179-9336-47ea-bd42-8f66403b7637"),
             "https://srl.ethz.ch/education/student-projects.html"),
+    "lmts": ("EPFL LMTS", None, epfl_projects.PAGES["lmts"]),
+    "create": ("EPFL CREATE", None, epfl_projects.PAGES["create"]),
 }
 _pos = [a for a in sys.argv[1:] if not a.startswith("-")]
 LAB = _pos[0] if _pos else "rsl"
@@ -85,6 +90,13 @@ def parse(raw, sirop=LAB != "rsl"):
             "desc": _clean(e.get("description"))[:220],
         }
     return list(out.values())
+
+
+def current():
+    if FEED_URL:
+        return parse(fetch(FEED_URL))
+    return [{"url": p["url"], "title": _s(p["title"]), "date": "", "desc": _s(p["desc"])}  # the pages carry no date
+            for p in epfl_projects.projects(LAB)]
 
 
 def diff_new(old_urls, entries):
@@ -255,12 +267,12 @@ def main():
     run_at = datetime.datetime.now().astimezone()  # TZ from env; the workflow pins Europe/Zurich
     pending = load_pending(run_at)
     try:
-        entries = parse(fetch(FEED_URL))
+        entries = current()
     except Exception as ex:
         print(f"FETCH_FAILED: {ex}\nPage: {PAGE_URL}")
         publish(run_at, "FETCH_FAILED", pending, error=str(ex))
         sys.exit(1)
-    if not entries:
+    if not entries and FEED_URL:  # an EPFL page without a single project raises above; [] there means all closed
         # ponytail: an empty feed is a normal NONE (listed=0, exit 0; small labs do run dry), but the
         # snapshot stays untouched so a soft failure can't re-report every project as new once it
         # recovers. Ceiling: projects dropped meanwhile are logged as removed only when the feed lists
